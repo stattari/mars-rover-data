@@ -44449,6 +44449,70 @@
           -3472.085
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RMC": "126_0",
+        "site": 126,
+        "drive": 0,
+        "sol": 5079,
+        "easting": 8143684.66,
+        "northing": -286061.072,
+        "elev_geoid": -3472.085,
+        "lon": 137.388886,
+        "lat": -4.82602331,
+        "roll": 3.97,
+        "pitch": 11.79,
+        "yaw": -171.6,
+        "yaw_rad": -2.99502,
+        "tilt": 12.43,
+        "dist_m": 0.0,
+        "dist_total_m": 38638.02,
+        "dist_km": 38.32,
+        "dist_mi": 23.81,
+        "drive_type": "final"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.388886,
+          -4.82602331,
+          -3472.085
+        ]
+      }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RMC": "127_0",
+        "site": 127,
+        "drive": 0,
+        "sol": 5082,
+        "easting": 8143664.501,
+        "northing": -286086.338,
+        "elev_geoid": -3468.79,
+        "lon": 137.3885459,
+        "lat": -4.82644956,
+        "roll": 7.67,
+        "pitch": 7.9,
+        "yaw": -149.06,
+        "yaw_rad": -2.60162,
+        "tilt": 10.99,
+        "dist_m": 32.86,
+        "dist_total_m": 38670.89,
+        "dist_km": 38.35,
+        "dist_mi": 23.83,
+        "drive_type": "final"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.3885459,
+          -4.82644956,
+          -3468.79
+        ]
+      }
     }
   ]
 }
