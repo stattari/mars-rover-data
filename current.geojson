@@ -5,32 +5,32 @@
     {
       "type": "Feature",
       "properties": {
-        "RMC": "127_246",
+        "RMC": "127_468",
         "site": 127,
-        "drive": 246,
-        "sol": 5091,
-        "easting": 8143667.707,
-        "northing": -286125.844,
-        "elev_geoid": -3460.624,
-        "lon": 137.3886,
-        "lat": -4.82711605,
-        "roll": -0.26,
-        "pitch": 11.15,
-        "yaw": 152.98,
-        "yaw_rad": 2.66995,
-        "tilt": 11.15,
-        "dist_m": 23.93,
-        "dist_total_m": 38714.0,
-        "dist_km": 38.39,
-        "dist_mi": 23.86,
+        "drive": 468,
+        "sol": 5093,
+        "easting": 8143656.584,
+        "northing": -286155.023,
+        "elev_geoid": -3455.648,
+        "lon": 137.3884123,
+        "lat": -4.82760832,
+        "roll": -2.28,
+        "pitch": 15.9,
+        "yaw": 159.83,
+        "yaw_rad": 2.78954,
+        "tilt": 16.06,
+        "dist_m": 31.71,
+        "dist_total_m": 38745.71,
+        "dist_km": 38.43,
+        "dist_mi": 23.88,
         "drive_type": "final"
       },
       "geometry": {
         "type": "Point",
         "coordinates": [
-          137.3886,
-          -4.82711605,
-          -3460.624
+          137.3884123,
+          -4.82760832,
+          -3455.648
         ]
       }
     }
