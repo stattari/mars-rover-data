@@ -44641,6 +44641,38 @@
           -3451.522
         ]
       }
+    },
+    {
+      "type": "Feature",
+      "properties": {
+        "RMC": "127_1026",
+        "site": 127,
+        "drive": 1026,
+        "sol": 5100,
+        "easting": 8143701.704,
+        "northing": -286176.153,
+        "elev_geoid": -3449.848,
+        "lon": 137.3891735,
+        "lat": -4.8279648,
+        "roll": 1.37,
+        "pitch": 9.14,
+        "yaw": 149.01,
+        "yaw_rad": 2.6008,
+        "tilt": 9.24,
+        "dist_m": 33.73,
+        "dist_total_m": 38810.55,
+        "dist_km": 38.49,
+        "dist_mi": 23.92,
+        "drive_type": "final"
+      },
+      "geometry": {
+        "type": "Point",
+        "coordinates": [
+          137.3891735,
+          -4.8279648,
+          -3449.848
+        ]
+      }
     }
   ]
 }
